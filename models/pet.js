@@ -1,8 +1,7 @@
-const { Sequelize, DataTypes } = require('sequelize');
-const databaseConnectionString = require('../databaseConnectionSequelize');
+const { DataTypes } = require('sequelize');
 const userModel = require('./web_user');
 
-const sequelize = new Sequelize(databaseConnectionString);
+const sequelize = require('../databaseConnectionSequelize');
 
 const petModel = sequelize.define(
   'pet',
