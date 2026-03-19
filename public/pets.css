@@ -1,0 +1,45 @@
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef3f7;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #1f6fb2;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background: #dfeaf3;
+      padding: 14px;
+      width: 380px;
+      border-radius: 4px;
+    }
+
+    table {
+      border-collapse: collapse;
+      background: white;
+      width: 100%;
+      max-width: 220px;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px 12px;
+      text-align: left;
+    }
+
+    th {
+      background: #ffffff;
+      font-weight: bold;
+    }
+
+    .count {
+      margin-top: 10px;
+      background: white;
+      display: inline-block;
+      padding: 8px 12px;
+      border: 1px solid #ccc;
+      border-top: none;
+    }
